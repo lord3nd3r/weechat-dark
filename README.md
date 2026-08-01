@@ -8,7 +8,7 @@ A dark WeeChat theme using a custom 256-color palette with muted greens, reds, a
 
 | File | Purpose |
 |---|---|
-| `snek-theme.sh` | Install script — applies the theme live via the WeeChat FIFO |
+| `dark-theme.sh` | Install script — applies the theme live via the WeeChat FIFO |
 | `weechat.conf` | Full config — `[palette]` and `[color]` sections contain the theme |
 | `logger.conf` | Backlog colors so scrollback history is legible after restart |
 
@@ -17,7 +17,7 @@ A dark WeeChat theme using a custom 256-color palette with muted greens, reds, a
 WeeChat must be running.
 
 ```bash
-bash snek-theme.sh
+bash dark-theme.sh
 ```
 
 That's it. The script finds the WeeChat FIFO automatically and applies every setting live. No restart required.
