@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# snek-theme.sh — apply snek's weechat theme via the FIFO
-# Usage: bash snek-theme.sh
+# dark-theme.sh — apply End3r's dark weechat theme via the FIFO
+# Usage: bash dark-theme.sh
 # WeeChat must be running.
 
 FIFO=$(ls "${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"/weechat/weechat_fifo_* 2>/dev/null | head -1)

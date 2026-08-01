@@ -24,7 +24,7 @@ That's it. The script finds the WeeChat FIFO automatically and applies every set
 
 ## Manual installation
 
-If you prefer to apply settings by hand, paste the `/set` commands from `snek-theme.sh` into WeeChat one block at a time.
+If you prefer to apply settings by hand, paste the `/set` commands from `dark-theme.sh` into WeeChat one block at a time.
 
 Or, with WeeChat **stopped**, copy the `[palette]` and `[color]` sections from `weechat.conf` and the `[color]` section from `logger.conf` into your own config files.
 
