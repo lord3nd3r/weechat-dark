@@ -1,5 +1,7 @@
 # Dark theme by End3r for weechat
 
+[![Donate - PayPal](https://img.shields.io/badge/Donate-PayPal-0070ba?style=for-the-badge&logo=paypal&logoColor=white)](https://3nd3r.net/paypal) [![Donate - BTC](https://img.shields.io/badge/Donate-BTC-f7931a?style=for-the-badge&logo=bitcoin&logoColor=white)](https://3nd3r.net/btc)
+
 ![Preview](preview.png)
 
 A dark WeeChat theme using a custom 256-color palette with muted greens, reds, and blues for nick colors, and a carefully tuned grayscale ramp for UI chrome. Designed to be easy on the eyes while keeping everything actually readable.
